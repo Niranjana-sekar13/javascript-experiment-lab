@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Record Explorer</h1>
+
+    <h2>Add Student</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="subject" placeholder="Subject">
+    <input type="number" id="mark" placeholder="Mark">
+
+    <button onclick="addStudent()">Add Student</button>
+
+    <h2>Search Student</h2>
+
+    <input type="text" id="search" placeholder="Search by name or subject">
+
+    <button onclick="searchStudent()">Search</button>
+    <button onclick="displayStudents()">Show All</button>
+
+    <h2>Student Statistics</h2>
+
+    <p id="count">Total Students: 0</p>
+    <p id="average">Average Mark: 0</p>
+    <p id="highest">Highest Mark: 0</p>
+
+    <!-- File Handling Section -->
+    <h2>File Handling</h2>
+
+    <button onclick="exportJSON()">Export JSON</button>
+
+    <br><br>
+
+    <input type="file" id="importFile" accept=".json,application/json">
+
+    <button onclick="importJSON()">Import JSON</button>
+
+    <!-- Student Records Section -->
+    <h2>Student Records</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Mark</th>
+            <th>Grade</th>
+            <th>Action</th>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
